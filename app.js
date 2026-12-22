@@ -160,7 +160,7 @@
     let active = null;
     for (const s of sections) { if (s.getBoundingClientRect().top <= mid) active = s; }
     for (const a of navLinks) {
-      if (active && a.dataset.section === active.id) a.setAttribute('aria-current', 'true');
+      if (active && a.dataset.section === active.id) a.setAttribute('aria-current', 'location');
       else a.removeAttribute('aria-current');
     }
     const visitEnd = visit.offsetTop + visit.offsetHeight;
