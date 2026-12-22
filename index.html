@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Garden Restaurant &amp; Bar — Cuisine indienne à Ouagadougou</title>
+<meta name="description" content="Royal Garden Restaurant &amp; Bar, cuisine indienne authentique à Koulouba, Ouagadougou. Passez le portail du jardin, traversez la véranda et découvrez la carte : tandoor, currys, grillades.">
+<meta name="theme-color" content="#0b080d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/poster.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+
+<a class="skip-link" href="#carte">Aller au contenu</a>
+
+<!-- ===== Le portail : écran d'entrée ===== -->
+<div class="gate" id="porte" role="dialog" aria-modal="true" aria-label="Bienvenue au Royal Garden">
+  <div class="gate-leaf gate-left" aria-hidden="true"></div>
+  <div class="gate-leaf gate-right" aria-hidden="true"></div>
+  <div class="gate-card">
+    <svg class="gate-arch" viewBox="0 0 100 130" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M3 129 V54 C3 31 27 23 50 2 C73 23 97 31 97 54 V129"/>
+      <path d="M9 129 V56 C9 38 30 31 50 12 C70 31 91 38 91 56 V129"/>
+    </svg>
+    <p class="label">Cuisine indienne · Ouagadougou</p>
+    <p class="gate-brand">Royal <em>Garden</em></p>
+    <p class="gate-sub">Restaurant &amp; Bar</p>
+    <div class="gate-actions">
+      <button class="btn btn-gold gate-enter" type="button" data-sound="on">Entrer en musique <span aria-hidden="true">♪</span></button>
+      <button class="link-line gate-enter" type="button" data-sound="off">Entrer sans le son</button>
+    </div>
+    <p class="gate-load" role="status" aria-live="polite">Préparation de la visite…</p>
+  </div>
+</div>
+
+<header class="top" id="haut">
+  <a class="brand" href="#visite" aria-label="Royal Garden Restaurant &amp; Bar, retour en haut de page">Royal <em>Garden</em></a>
+
+  <button class="sound-btn" type="button" aria-pressed="false" aria-label="Son : musique d'ambiance">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sound-label">Son</span>
+  </button>
+
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+    <span class="menu-icon" aria-hidden="true"></span>
+    <span class="menu-label">Menu</span>
+  </button>
+
+  <nav id="nav" class="nav" aria-label="Navigation principale">
+    <a href="#carte" data-section="carte">La carte</a>
+    <a href="#maison" data-section="maison">La maison</a>
+    <a href="#lieux" data-section="lieux">Les lieux</a>
+    <a href="#infos" data-section="infos">Infos</a>
+    <a class="btn btn-line nav-cta" href="#reservation" data-section="reservation">Réserver</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ===== La visite : vidéo pilotée par le défilement ===== -->
+  <section id="visite" class="visit" aria-label="Visite du restaurant en vidéo">
+    <div class="stage">
+      <video id="visite-video" muted playsinline preload="none" poster="media/poster.jpg" tabindex="-1" aria-hidden="true"></video>
+      <div class="scrim" aria-hidden="true"></div>
+
+      <div class="overlay intro" data-from="0" data-to="2.6">
+        <p class="label">Restaurant &amp; Bar · Koulouba</p>
+        <h1>Royal Garden, les saveurs de l'Inde à <em>Ouagadougou</em>.</h1>
+        <p class="text">Passez le portail du jardin, traversez la véranda et rejoignez la salle. Faites défiler pour entrer.</p>
+        <p class="actions">
+          <a class="btn btn-gold" href="#reservation">Réserver une table <span aria-hidden="true">→</span></a>
+          <a class="link-line" href="#carte">Voir la carte</a>
+        </p>
+      </div>
+
+      <div class="overlay" data-from="3.2" data-to="7.6">
+        <p class="numeral">I</p>
+        <h2>La soirée commence <em>dehors</em>.</h2>
+        <p class="text">Une allée, un palmier, des guirlandes de lumière et quelques tables sur la pelouse.</p>
+        <ul class="chips"><li>Pelouse</li><li>Palmier</li><li>Guirlandes</li></ul>
+      </div>
+
+      <div class="overlay" data-from="10" data-to="15.8">
+        <p class="numeral">II</p>
+        <h2>Sous les roseaux, la <em>véranda</em>.</h2>
+        <p class="text">Un plafond de roseaux, des lampes en osier, des ventilateurs et des fresques de paysages.</p>
+        <ul class="chips"><li>Roseaux</li><li>Osier</li><li>Fresques</li></ul>
+      </div>
+
+      <div class="overlay" data-from="18" data-to="23.6">
+        <p class="numeral">III</p>
+        <h2>Lampions, bois et <em>nappes rouges</em>.</h2>
+        <p class="text">La salle climatisée et son bar en bois, sous les lampions de couleur.</p>
+        <ul class="chips"><li>Salle climatisée</li><li>Bar</li><li>Tables dressées</li></ul>
+      </div>
+
+      <div class="overlay dish" data-from="25" data-to="31">
+        <p class="numeral">IV <span class="label">La signature</span></p>
+        <h2>Et puis, le plat <em>arrive</em>.</h2>
+        <p class="text">Mixed Non Veg Platter : poisson tikka, poulet seekh, mouton, poulet tikka et cuisses de poulet. 15&nbsp;000&nbsp;F.</p>
+        <p class="actions">
+          <a class="btn btn-gold" href="https://wa.me/22666763299" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp <span aria-hidden="true">→</span></a>
+        </p>
+      </div>
+
+      <ol class="rail" aria-label="Étapes de la visite">
+        <li><button type="button" data-t="3.6" data-from="0" data-to="9.5"><span class="rail-name"><span class="art">Le </span>jardin</span><span class="rail-line" aria-hidden="true"></span></button></li>
+        <li><button type="button" data-t="11" data-from="9.5" data-to="17"><span class="rail-name"><span class="art">La </span>véranda</span><span class="rail-line" aria-hidden="true"></span></button></li>
+        <li><button type="button" data-t="19" data-from="17" data-to="24.5"><span class="rail-name"><span class="art">La </span>salle</span><span class="rail-line" aria-hidden="true"></span></button></li>
+        <li><button type="button" data-t="27.5" data-from="24.5" data-to="99"><span class="rail-name"><span class="art">La </span>table</span><span class="rail-line" aria-hidden="true"></span></button></li>
+      </ol>
+
+      <div class="progress" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ===== Bandeau défilant ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Cuisine indienne authentique</span><i>✦</i><span>Tandoor</span><i>✦</i><span>Currys</span><i>✦</i><span>Grillades</span><i>✦</i><span>Jardin &amp; véranda</span><i>✦</i><span>Royal Garden</span><i>✦</i>
+      <span>Cuisine indienne authentique</span><i>✦</i><span>Tandoor</span><i>✦</i><span>Currys</span><i>✦</i><span>Grillades</span><i>✦</i><span>Jardin &amp; véranda</span><i>✦</i><span>Royal Garden</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== La carte ===== -->
+  <section id="carte" class="section carte">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>La <em>carte</em></h2>
+        <p class="text">Une sélection de la carte du Royal Garden. Les prix sont indiqués en francs CFA.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="Rubriques de la carte">
+        <button type="button" role="tab" id="tab-tandoor" aria-controls="panel-tandoor" aria-selected="true"><span class="tab-num">01</span>Tandoor</button>
+        <button type="button" role="tab" id="tab-entrees" aria-controls="panel-entrees" aria-selected="false" tabindex="-1"><span class="tab-num">02</span>Entrées</button>
+        <button type="button" role="tab" id="tab-plats" aria-controls="panel-plats" aria-selected="false" tabindex="-1"><span class="tab-num">03</span>Plats</button>
+        <button type="button" role="tab" id="tab-soupes" aria-controls="panel-soupes" aria-selected="false" tabindex="-1"><span class="tab-num">04</span>Soupes &amp; raïtas</button>
+        <button type="button" role="tab" id="tab-desserts" aria-controls="panel-desserts" aria-selected="false" tabindex="-1"><span class="tab-num">05</span>Desserts</button>
+      </div>
+
+      <div class="carte-body">
+        <figure class="plate reveal">
+          <img src="media/plat.jpg" alt="Le Mixed Non Veg Platter : long plat blanc garni de grillades tandoori" width="850" height="1020" loading="lazy">
+          <figcaption>Mixed Non Veg Platter</figcaption>
+        </figure>
+
+        <div class="panels">
+          <div role="tabpanel" id="panel-tandoor" aria-labelledby="tab-tandoor">
+            <p class="label">Grillades au four traditionnel</p>
+            <ul class="dishes">
+              <li><div class="row"><span class="name">Mixed Non Veg Platter <span class="tag">Signature</span></span><span class="dots"></span><span class="price">15&nbsp;000&nbsp;F</span></div><p>Assiette de poisson tikka, poulet seekh, mouton, poulet tikka et cuisses de poulet.</p></li>
+              <li><div class="row"><span class="name">Tandoori Chicken</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Poulet mariné au lait caillé épicé, grillé au four traditionnel en céramique.</p></li>
+              <li><div class="row"><span class="name">Murg Tikka</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Cubes de poulet marinés au yaourt, à l'ail, au gingembre et aux épices.</p></li>
+              <li><div class="row"><span class="name">Afghani Chicken</span><span class="dots"></span><span class="price">5&nbsp;500&nbsp;F</span></div><p>Poulet grillé à l'afghane, mariné à la crème, au yaourt et à la pâte de noix de cajou.</p></li>
+              <li><div class="row"><span class="name">Murg Seekh Kebab</span><span class="dots"></span><span class="price">6&nbsp;000&nbsp;F</span></div><p>Kebabs de poulet aux épices.</p></li>
+              <li><div class="row"><span class="name">Fish Tikka</span><span class="dots"></span><span class="price">6&nbsp;000&nbsp;F</span></div><p>Filet de poisson mariné au yaourt, gingembre, ail et épices, cuit au barbecue.</p></li>
+              <li><div class="row"><span class="name">Tandoori Prawns</span><span class="dots"></span><span class="price">8&nbsp;000&nbsp;F</span></div><p>Gambas fraîches marinées au yaourt, gingembre, ail et épices, cuites au gril.</p></li>
+              <li><div class="row"><span class="name">Paneer Tikka</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Fromage cottage fait maison, mariné au lait caillé et aux épices traditionnelles.</p></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="panel-entrees" aria-labelledby="tab-entrees" hidden>
+            <p class="label">Pour commencer</p>
+            <ul class="dishes">
+              <li><div class="row"><span class="name">Veg Samosa</span><span class="dots"></span><span class="price">2&nbsp;500&nbsp;F</span></div><p>Chaussons croustillants aux pommes de terre et aux épices.</p></li>
+              <li><div class="row"><span class="name">Chicken Samosa</span><span class="dots"></span><span class="price">3&nbsp;000&nbsp;F</span></div><p>Chaussons croustillants au poulet et aux épices.</p></li>
+              <li><div class="row"><span class="name">Gobhi 65</span><span class="dots"></span><span class="price">3&nbsp;500&nbsp;F</span></div><p>Entrée du sud de l'Inde : chou-fleur en panure croustillante, épices et feuilles de curry.</p></li>
+              <li><div class="row"><span class="name">Chili's Chicken</span><span class="dots"></span><span class="price">3&nbsp;500&nbsp;F</span></div><p>Cubes de poulet désossé, poivron et oignon poêlés aux épices.</p></li>
+              <li><div class="row"><span class="name">Chicken Manchurian</span><span class="dots"></span><span class="price">4&nbsp;000&nbsp;F</span></div><p>Bouchées de poulet frites, servies avec une sauce pimentée et acidulée.</p></li>
+              <li><div class="row"><span class="name">Royal Garden Chicken</span><span class="dots"></span><span class="price">4&nbsp;500&nbsp;F</span></div><p>Poulet frit croustillant au gingembre et à l'ail, servi dans une sauce épicée spéciale.</p></li>
+              <li><div class="row"><span class="name">Fish Finger</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Tranches de poisson frit, brun doré.</p></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="panel-plats" aria-labelledby="tab-plats" hidden>
+            <p class="label">Plats principaux</p>
+            <ul class="dishes">
+              <li><div class="row"><span class="name">Butter Chicken</span><span class="dots"></span><span class="price">5&nbsp;500&nbsp;F</span></div><p>Poulet cuit au barbecue, puis dans une sauce à la tomate, à la pâte de noix de cajou et à la crème.</p></li>
+              <li><div class="row"><span class="name">Chicken Tikka Butter Masala</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Pièces de poulet grillées, cuites dans une sauce crémeuse et acidulée, légèrement épicée.</p></li>
+              <li><div class="row"><span class="name">Kadai Chicken</span><span class="dots"></span><span class="price">4&nbsp;500&nbsp;F</span></div><p>Poulet cuit dans une poêle kadai avec des épices, des oignons, de la tomate et du piment doux.</p></li>
+              <li><div class="row"><span class="name">Chicken Do Piaza</span><span class="dots"></span><span class="price">5&nbsp;000&nbsp;F</span></div><p>Poulet au curry à base de deux variétés d'oignons et d'épices.</p></li>
+              <li><div class="row"><span class="name">Chicken Patiyala</span><span class="dots"></span><span class="price">6&nbsp;000&nbsp;F</span></div><p>Poulet farci avec omelette, servi avec deux sauces.</p></li>
+              <li><div class="row"><span class="name">Mutton Rogan Josh</span><span class="dots"></span><span class="price">4&nbsp;500&nbsp;F</span></div><p>Recette d'agneau épicé du Cachemire, au garam masala, dans une sauce au yaourt.</p></li>
+              <li><div class="row"><span class="name">Tawa Mutton</span><span class="dots"></span><span class="price">6&nbsp;000&nbsp;F</span></div><p>Agneau cuit avec une julienne de légumes dans une sauce riche, à la poêle tawa.</p></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="panel-soupes" aria-labelledby="tab-soupes" hidden>
+            <p class="label">Soupes et raïtas</p>
+            <ul class="dishes">
+              <li><div class="row"><span class="name">Cream Of Tomato</span><span class="dots"></span><span class="price">2&nbsp;000&nbsp;F</span></div><p>Velouté de tomates.</p></li>
+              <li><div class="row"><span class="name">Murg Ka Shorba</span><span class="dots"></span><span class="price">2&nbsp;500&nbsp;F</span></div><p>Soupe de poulet légèrement épicée.</p></li>
+              <li><div class="row"><span class="name">Dal Shorba</span><span class="dots"></span><span class="price">2&nbsp;000&nbsp;F</span></div><p>Soupe aux lentilles.</p></li>
+              <li><div class="row"><span class="name">Chicken Hot &amp; Sour</span><span class="dots"></span><span class="price">3&nbsp;000&nbsp;F</span></div><p>Soupe acidulée au poulet, champignons, chou et carottes.</p></li>
+              <li><div class="row"><span class="name">Veg Raita</span><span class="dots"></span><span class="price">1&nbsp;500&nbsp;F</span></div><p>Concombre, oignon et tomate au yaourt.</p></li>
+              <li><div class="row"><span class="name">Boondi Raita</span><span class="dots"></span><span class="price">2&nbsp;000&nbsp;F</span></div><p>Yaourt épicé au boondi.</p></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" hidden>
+            <p class="label">Pour finir</p>
+            <ul class="dishes">
+              <li><div class="row"><span class="name">Gulab Jamun, 2 pièces</span><span class="dots"></span><span class="price">3&nbsp;000&nbsp;F</span></div><p>Boulettes frites de lait épaissi, trempées dans un sirop de sucre à la rose.</p></li>
+              <li><div class="row"><span class="name">Kulfi</span><span class="dots"></span><span class="price">3&nbsp;000&nbsp;F</span></div><p>Glace indienne traditionnelle.</p></li>
+              <li><div class="row"><span class="name">Shahi Tukda</span><span class="dots"></span><span class="price">2&nbsp;500&nbsp;F</span></div><p>Dessert royal d'Hyderabad, riche et crémeux : pain, lait concentré et fruits secs.</p></li>
+              <li><div class="row"><span class="name">Ice Cream</span><span class="dots"></span><span class="price">2&nbsp;000&nbsp;F</span></div><p>Crème glacée, vanille ou chocolat.</p></li>
+              <li><div class="row"><span class="name">Tea / Coffee</span><span class="dots"></span><span class="price">1&nbsp;000&nbsp;F</span></div><p>Thé ou café.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-foot reveal">
+        <p class="serif-line">Une envie se précise ?</p>
+        <a class="btn btn-gold" href="https://wa.me/22666763299" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== La maison ===== -->
+  <section id="maison" class="section maison">
+    <div class="wrap maison-grid">
+      <div class="maison-head reveal">
+        <p class="label">La maison</p>
+        <h2>Les saveurs authentiques de l'Inde, servies avec <em>amour</em>.</h2>
+      </div>
+
+      <div class="collage">
+        <figure class="collage-main reveal-img"><img src="media/jardin.jpg" alt="Le jardin et la façade du restaurant de nuit, avec ses guirlandes lumineuses" width="1360" height="1020" loading="lazy"></figure>
+        <figure class="collage-small reveal-img" data-parallax="0.12"><img src="media/salle.jpg" alt="La salle à manger, tables dressées de blanc et de rouge" width="1360" height="1020" loading="lazy"></figure>
+      </div>
+
+      <div class="maison-text reveal">
+        <p>Bienvenue au Royal Garden. Ici, la cuisine est faite avec l'ingéniosité et la passion qu'inspirent les saveurs de l'Inde. La maison est spécialisée dans la cuisine indienne authentique.</p>
+        <p>Goûtez nos currys, nos grillades et vos plats indiens préférés : une carte pleine de saveurs, pour tous les appétits.</p>
+        <p class="serif-line">À Koulouba, au cœur de <em>Ouagadougou</em>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Les lieux : défilement horizontal ===== -->
+  <section id="lieux" class="lieux" aria-label="Les lieux du restaurant">
+    <div class="lieux-pin">
+      <div class="lieux-head wrap">
+        <div>
+          <p class="label">Les lieux</p>
+          <h2>Du jardin au bar, cinq <em>ambiances</em>.</h2>
+        </div>
+        <p class="lieux-count" aria-hidden="true"><span class="lieux-current">I</span> / V</p>
+      </div>
+
+      <ol class="lieux-track">
+        <li class="lieu">
+          <figure><img src="media/jardin.jpg" alt="Le jardin de nuit : pelouse, palmier et guirlandes lumineuses" width="1360" height="1020" loading="lazy"></figure>
+          <div class="lieu-text"><span class="numeral">I</span><h3>Le jardin</h3><p>Une pelouse, un palmier et des guirlandes de lumière. Quelques tables dehors, face à la façade.</p></div>
+        </li>
+        <li class="lieu">
+          <figure><img src="media/veranda.jpg" alt="La véranda couverte et ses tables" width="1360" height="1020" loading="lazy"></figure>
+          <div class="lieu-text"><span class="numeral">II</span><h3>La véranda</h3><p>Un plafond de roseaux, des lampes en osier et des fresques de paysages sur les murs.</p></div>
+        </li>
+        <li class="lieu">
+          <figure><img src="media/buffet.jpg" alt="Le buffet dressé dans la véranda" width="1360" height="1020" loading="lazy"></figure>
+          <div class="lieu-text"><span class="numeral">III</span><h3>Le buffet</h3><p>La table du buffet, dressée dans la véranda.</p></div>
+        </li>
+        <li class="lieu">
+          <figure><img src="media/salle.jpg" alt="La salle à manger, côté bar" width="1360" height="1020" loading="lazy"></figure>
+          <div class="lieu-text"><span class="numeral">IV</span><h3>La salle</h3><p>La salle climatisée : tables dressées de blanc et de rouge, sous les lampions de couleur.</p></div>
+        </li>
+        <li class="lieu">
+          <figure><img src="media/bar.jpg" alt="Le bar en bois et ses étagères de bouteilles" width="1360" height="1020" loading="lazy"></figure>
+          <div class="lieu-text"><span class="numeral">V</span><h3>Le bar</h3><p>Un comptoir en bois, des étagères de bouteilles et une guirlande de roses.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Réservation ===== -->
+  <section id="reservation" class="section reservation">
+    <div class="wrap resa-grid">
+      <div class="resa-intro reveal">
+        <p class="label">Réservation</p>
+        <h2>Réservez votre <em>soirée</em>.</h2>
+        <p class="text">Choisissez le jour, l'heure et le nombre de convives. Votre demande s'ouvre dans WhatsApp, et le restaurant vous confirme la table.</p>
+
+        <dl class="hours">
+          <div><dt>Lundi</dt><dd>18&nbsp;h à 22&nbsp;h</dd></div>
+          <div><dt>Mardi au dimanche</dt><dd>10&nbsp;h à 15&nbsp;h · 17&nbsp;h&nbsp;30 à 23&nbsp;h</dd></div>
+        </dl>
+
+        <p class="label label-muted">Ou par téléphone</p>
+        <p class="phones"><a href="tel:+22666763299">+226 66 76 32 99</a><a href="tel:+22666763295">+226 66 76 32 95</a></p>
+      </div>
+
+      <form class="resa-form reveal" id="resa-form" novalidate>
+        <fieldset>
+          <legend><span class="tab-num">01</span>Le jour</legend>
+          <div class="days" id="resa-days" role="group" aria-label="Choisir le jour"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="tab-num">02</span>L'heure</legend>
+          <div class="period" role="group" aria-label="Moment du repas">
+            <button type="button" data-period="midi" aria-pressed="false">Midi</button>
+            <button type="button" data-period="soir" aria-pressed="true">Soir</button>
+          </div>
+          <div class="slots" id="resa-slots" role="group" aria-label="Choisir l'heure"></div>
+          <p class="field-error" id="err-time" hidden>Choisissez une heure.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="tab-num">03</span>Les convives</legend>
+          <div class="guests">
+            <button type="button" id="guests-minus" aria-label="Un convive de moins">−</button>
+            <p class="guests-value"><output id="guests-value" aria-live="polite">2</output><span>couverts</span></p>
+            <button type="button" id="guests-plus" aria-label="Un convive de plus">+</button>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="tab-num">04</span>Votre nom</legend>
+          <label class="field-label" for="resa-name">Nom pour la réservation</label>
+          <input class="field" id="resa-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+          <p class="field-error" id="err-name" hidden>Indiquez un nom pour la réservation.</p>
+        </fieldset>
+
+        <p class="resa-summary" id="resa-summary" aria-live="polite"></p>
+        <button class="btn btn-gold btn-block" type="submit">Envoyer sur WhatsApp <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="infos">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="brand-big">Royal <em>Garden</em></p>
+      <p class="text">La passion et les saveurs authentiques de l'Inde, servies avec amour à Ouagadougou.</p>
+    </div>
+    <div>
+      <h3 class="label">Adresse</h3>
+      <address>Avenue du Président Saye Zerbo<br>Rue Alimata Salambéré, Koulouba<br>Ouagadougou, Burkina Faso</address>
+      <a class="link-line" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Garden+Restaurant+Ouagadougou" target="_blank" rel="noopener noreferrer">Voir sur Google Maps</a>
+    </div>
+    <div>
+      <h3 class="label">Horaires</h3>
+      <p>Lundi : 18&nbsp;h à 22&nbsp;h</p>
+      <p>Mardi au dimanche :<br>10&nbsp;h à 15&nbsp;h · 17&nbsp;h&nbsp;30 à 23&nbsp;h</p>
+    </div>
+    <nav aria-label="Réseaux sociaux">
+      <h3 class="label">Nous suivre</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/RoyalGardenRestaurantOuagadougou" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com/royalgardenouaga/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://wa.me/22666763299" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="copyright wrap">© Royal Garden Restaurant</p>
+</footer>
+
+<!-- Cartouche tournant « Réserver » -->
+<a class="badge" href="#reservation" aria-label="Réserver une table">
+  <svg viewBox="0 0 120 120" aria-hidden="true">
+    <defs><path id="badge-circle" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
+    <text><textPath href="#badge-circle" textLength="282">RÉSERVER UNE TABLE · ROYAL GARDEN · </textPath></text>
+  </svg>
+  <span class="badge-core">Réserver</span>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
